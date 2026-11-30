@@ -42,7 +42,10 @@
           },
           {
             "name": "Tokyo",
-            "zone": "Asia/Tokyo"
+            "zone": "Asia/Tokyo",
+            "people": [
+              "peta havli"
+            ]
           },
           {
             "name": "Miami",
