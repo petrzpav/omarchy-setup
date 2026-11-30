@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.51] - 2026-11-30
+
+### Added
+
+- Ladybird web browser (`ladybird-bin`) is installed with the packages.
+
 ## [0.1.50] - 2026-11-28
 
 ### Removed
@@ -368,6 +374,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.51]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.50...v0.1.51
 [0.1.50]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.49...v0.1.50
 [0.1.49]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.48...v0.1.49
 [0.1.48]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.47...v0.1.48

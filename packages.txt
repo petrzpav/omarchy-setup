@@ -16,6 +16,7 @@ github-cli                   # The GitHub CLI
 google-cloud-cli             # Command line tools for Google Cloud: gcloud and bq
 intel-compute-runtime        # Intel(R) Graphics Compute Runtime for oneAPI Level Zero and OpenCL(TM) Driver
 kdenlive                     # A non-linear video editor for Linux using the MLT video framework
+ladybird-bin                 # Truly independent web browser (alpha)
 lazydocker                   # A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
 level-zero-loader            # API for accessing low level interfaces in oneAPI platform devices (loader)
 libpulse                     # A featureful, general-purpose sound server (client library)
