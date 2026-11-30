@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.52] - 2026-11-30
+
+### Changed
+
+- The bar layout is updated.
+
 ## [0.1.51] - 2026-11-30
 
 ### Added
@@ -375,6 +381,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.52]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.51...v0.1.52
 [0.1.51]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.50...v0.1.51
 [0.1.50]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.49...v0.1.50
 [0.1.49]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.48...v0.1.49
