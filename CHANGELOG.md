@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.55] - 2026-12-01
+
+### Added
+
+- The bar shows an AirPods widget, placed after the tray icons.
+- The `pods` package shows AirPods battery, listening modes and microphone.
+
 ## [0.1.54] - 2026-12-01
 
 ### Changed
@@ -394,6 +401,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.55]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.54...v0.1.55
 [0.1.54]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.53...v0.1.54
 [0.1.53]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.52...v0.1.53
 [0.1.52]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.51...v0.1.52
