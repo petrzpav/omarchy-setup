@@ -35,7 +35,9 @@ pipewire-alsa                # Low-latency audio/video router and processor - AL
 pipewire-pulse               # Low-latency audio/video router and processor - PulseAudio replacement
 python-pillow                # Python Imaging Library (PIL) fork
 rbw                          # Unofficial Bitwarden CLI
+sddm                         # QML based X11 and Wayland display manager
 tpm2-tools                   # Trusted Platform Module 2.0 tools based on tpm2-tss
 ttf-ia-writer                # Subset of the fonts provided by iA Writer
+udiskie                      # Removable disk automounter using udisks
 xorg-xsetroot                # Classic X utility to set your root window background to a given pattern or color
 xournalpp                    # Handwriting notetaking software with PDF annotation support
