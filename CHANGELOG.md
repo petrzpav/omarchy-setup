@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.54] - 2026-12-01
+
+### Changed
+
+- The bar clock shows a short date and time, like "Tue 1 Dec 14:20", instead of the full weekday and time.
+
 ## [0.1.53] - 2026-12-01
 
 ### Added
@@ -387,6 +393,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.54]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.53...v0.1.54
 [0.1.53]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.52...v0.1.53
 [0.1.52]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.51...v0.1.52
 [0.1.51]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.50...v0.1.51
