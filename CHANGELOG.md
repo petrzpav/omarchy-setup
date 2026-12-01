@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.53] - 2026-12-01
+
+### Added
+
+- udiskie automounts removable disks.
+- sddm display manager is installed.
+
 ## [0.1.52] - 2026-11-30
 
 ### Changed
@@ -380,6 +387,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.53]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.52...v0.1.53
 [0.1.52]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.51...v0.1.52
 [0.1.51]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.50...v0.1.51
 [0.1.50]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.49...v0.1.50
