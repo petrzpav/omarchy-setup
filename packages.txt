@@ -33,6 +33,7 @@ owe-lockfeed                 # Lock screen video feed module for the OWE wallpap
 pipewire                     # Low-latency audio/video router and processor
 pipewire-alsa                # Low-latency audio/video router and processor - ALSA configuration
 pipewire-pulse               # Low-latency audio/video router and processor - PulseAudio replacement
+pods                         # AirPods battery, listening modes and microphone, with an Omarchy bar widget
 python-pillow                # Python Imaging Library (PIL) fork
 rbw                          # Unofficial Bitwarden CLI
 sddm                         # QML based X11 and Wayland display manager
