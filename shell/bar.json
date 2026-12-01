@@ -27,14 +27,13 @@
     ],
     "centerEnd": [
       {
-        "id": "omarchy.elsewhen",
         "cities": [
           {
-            "name": "Prague",
-            "zone": "Europe/Prague",
             "lat": 50.08804,
             "lon": 14.42076,
-            "region": "CZ"
+            "name": "Prague",
+            "region": "CZ",
+            "zone": "Europe/Prague"
           },
           {
             "name": "Dubai",
@@ -42,27 +41,27 @@
           },
           {
             "name": "Tokyo",
-            "zone": "Asia/Tokyo",
             "people": [
               "peta havli"
-            ]
+            ],
+            "zone": "Asia/Tokyo"
           },
           {
-            "name": "Miami",
-            "zone": "America/New_York",
             "lat": 25.77427,
             "lon": -80.19366,
-            "region": "Florida, US"
+            "name": "Miami",
+            "region": "Florida, US",
+            "zone": "America/New_York"
           },
           {
-            "name": "Honolulu",
-            "zone": "Pacific/Honolulu",
             "lat": 21.30694,
             "lon": -157.85834,
-            "region": "Hawaii, US",
+            "name": "Honolulu",
             "people": [
               "@jiripavelka"
-            ]
+            ],
+            "region": "Hawaii, US",
+            "zone": "Pacific/Honolulu"
           }
         ],
         "here": {
@@ -72,7 +71,8 @@
           "region": "CZ",
           "zone": "Europe/Prague"
         },
-        "hour24": true
+        "hour24": true,
+        "id": "omarchy.elsewhen"
       },
       {
         "id": "omarchy.weather"
@@ -130,25 +130,25 @@
     ],
     "tray": []
   },
-  "position": "bottom",
   "monitors": {
-    "eDP-1": {
-      "enabled": true,
-      "position": "bottom",
-      "width": 100,
-      "height": 0,
-      "background": "transparent",
-      "style": "default",
-      "contentSize": 13
-    },
     "DP-2": {
-      "enabled": true,
-      "position": "bottom",
-      "width": 100,
-      "height": 26,
       "background": "blur",
+      "contentSize": 0,
+      "enabled": true,
+      "height": 26,
+      "position": "bottom",
       "style": "default",
-      "contentSize": 0
+      "width": 100
+    },
+    "eDP-1": {
+      "background": "transparent",
+      "contentSize": 13,
+      "enabled": true,
+      "height": 0,
+      "position": "bottom",
+      "style": "default",
+      "width": 100
     }
-  }
+  },
+  "position": "bottom"
 }
