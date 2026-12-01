@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.55] - 2026-12-01
+
+### Added
+
+- The bar shows an AirPods widget, placed after the tray icons.
+- The `pods` package shows AirPods battery, listening modes and microphone.
+
 ## [0.1.54] - 2026-12-01
 
 ### Changed
@@ -393,6 +400,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.55]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.54...v0.1.55
 [0.1.54]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.53...v0.1.54
 [0.1.53]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.52...v0.1.53
 [0.1.52]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.51...v0.1.52
