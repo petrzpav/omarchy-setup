@@ -110,7 +110,7 @@
       {
         "id": "petrzpav.wallswap",
         "interval": "180",
-        "sources": "wallhaven apod"
+        "sources": "apod wallhaven"
       },
       {
         "id": "omarchy.agents"
@@ -144,13 +144,13 @@
       "width": 100
     },
     "eDP-1": {
-      "background": "transparent",
-      "contentSize": 13,
       "enabled": true,
-      "height": 0,
       "position": "bottom",
+      "width": 100,
+      "height": 0,
+      "background": "blur",
       "style": "default",
-      "width": 100
+      "contentSize": 13
     }
   },
   "position": "bottom"
