@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.56] - 2026-12-02
+
+### Changed
+
+- Bar on the laptop screen (eDP-1) is blurred instead of transparent.
+- Wallpaper rotation tries APOD first, then Wallhaven.
+
 ## [0.1.55] - 2026-12-01
 
 ### Added
@@ -401,6 +408,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.56]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.55...v0.1.56
 [0.1.55]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.54...v0.1.55
 [0.1.54]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.53...v0.1.54
 [0.1.53]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.52...v0.1.53
