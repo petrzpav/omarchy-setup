@@ -146,9 +146,9 @@
     "eDP-1": {
       "enabled": true,
       "position": "bottom",
-      "width": 100,
+      "width": 69,
       "height": 0,
-      "background": "blur",
+      "background": "solid",
       "style": "default",
       "contentSize": 13
     }
