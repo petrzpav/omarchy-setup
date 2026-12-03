@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.59] - 2026-12-03
+
+### Changed
+
+- The bar on the laptop screen (eDP-1) spans the full screen width instead of 69%.
+
 ## [0.1.58] - 2026-12-03
 
 ### Changed
@@ -421,6 +427,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.59]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.58...v0.1.59
 [0.1.58]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.57...v0.1.58
 [0.1.57]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.56...v0.1.57
 [0.1.56]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.55...v0.1.56
