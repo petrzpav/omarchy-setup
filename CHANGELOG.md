@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.57] - 2026-12-03
+
+### Changed
+
+- The bar on the laptop screen (eDP-1) has a solid background instead of a blurred one.
+- The bar on the laptop screen (eDP-1) is narrower, 69% of the screen width instead of 100%.
+
 ## [0.1.56] - 2026-12-02
 
 ### Changed
@@ -407,6 +414,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.57]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.56...v0.1.57
 [0.1.56]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.55...v0.1.56
 [0.1.55]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.54...v0.1.55
 [0.1.54]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.53...v0.1.54
