@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.59] - 2026-12-03
+
+### Changed
+
+- The bar on the laptop screen (eDP-1) spans the full screen width instead of 69%.
+
 ## [0.1.58] - 2026-12-03
 
 ### Changed
@@ -422,6 +428,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.59]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.58...v0.1.59
 [0.1.58]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.57...v0.1.58
 [0.1.57]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.56...v0.1.57
 [0.1.56]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.55...v0.1.56
