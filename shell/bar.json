@@ -88,9 +88,6 @@
     ],
     "right": [
       {
-        "id": "superwhisper.panel"
-      },
-      {
         "id": "omarchy.tray"
       },
       {
@@ -98,6 +95,9 @@
       },
       {
         "id": "omarchy.keyboard-layout"
+      },
+      {
+        "id": "superwhisper.panel"
       },
       {
         "exec": "~/.config/omarchy/plugins/petrzpav.alerts/bin/alerts-bar",
@@ -108,12 +108,12 @@
         "type": "command"
       },
       {
+        "id": "omarchy.agents"
+      },
+      {
         "id": "petrzpav.wallswap",
         "interval": "180",
         "sources": "apod wallhaven"
-      },
-      {
-        "id": "omarchy.agents"
       },
       {
         "id": "omarchy.bluetooth"
