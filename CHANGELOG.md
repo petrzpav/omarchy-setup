@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.60] - 2026-12-04
+
+### Changed
+
+- The bottom bar text is larger.
+- The bottom bar background is translucent with a blur instead of solid.
+
 ## [0.1.59] - 2026-12-03
 
 ### Changed
@@ -427,6 +434,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.60]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.59...v0.1.60
 [0.1.59]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.58...v0.1.59
 [0.1.58]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.57...v0.1.58
 [0.1.57]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.56...v0.1.57
