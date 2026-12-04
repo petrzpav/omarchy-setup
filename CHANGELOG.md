@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.65] - 2026-12-04
+
+### Added
+
+- Hermes Desktop, a native desktop shell for Hermes Agent, is installed with the package list.
+
 ## [0.1.64] - 2026-12-04
 
 ### Changed
@@ -465,6 +471,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.65]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.64...v0.1.65
 [0.1.64]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.63...v0.1.64
 [0.1.63]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.62...v0.1.63
 [0.1.62]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.61...v0.1.62
