@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.65] - 2026-12-04
+
+### Added
+
+- Hermes Desktop, a native desktop shell for Hermes Agent, is installed with the package list.
+
 ## [0.1.64] - 2026-12-04
 
 ### Changed
@@ -464,6 +470,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.65]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.64...v0.1.65
 [0.1.64]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.63...v0.1.64
 [0.1.63]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.62...v0.1.63
 [0.1.62]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.61...v0.1.62
