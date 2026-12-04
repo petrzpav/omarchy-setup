@@ -14,6 +14,7 @@ fwupd                        # Simple daemon to allow session software to update
 ghostty                      # Fast, native, feature-rich terminal emulator pushing modern features
 github-cli                   # The GitHub CLI
 google-cloud-cli             # Command line tools for Google Cloud: gcloud and bq
+hermes-desktop               # Native desktop shell for Hermes Agent
 intel-compute-runtime        # Intel(R) Graphics Compute Runtime for oneAPI Level Zero and OpenCL(TM) Driver
 kdenlive                     # A non-linear video editor for Linux using the MLT video framework
 ladybird-bin                 # Truly independent web browser (alpha)
