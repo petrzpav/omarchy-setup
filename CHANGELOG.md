@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.61] - 2026-12-04
+
+### Added
+
+- Packages limine.
+
+### Removed
+
+- Packages limine.
+
 ## [0.1.60] - 2026-12-04
 
 ### Changed
@@ -434,6 +444,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.61]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.60...v0.1.61
 [0.1.60]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.59...v0.1.60
 [0.1.59]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.58...v0.1.59
 [0.1.58]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.57...v0.1.58

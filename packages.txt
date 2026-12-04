@@ -20,7 +20,7 @@ ladybird-bin                 # Truly independent web browser (alpha)
 lazydocker                   # A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
 level-zero-loader            # API for accessing low level interfaces in oneAPI platform devices (loader)
 libpulse                     # A featureful, general-purpose sound server (client library)
-limine                       # Modern, secure, portable, multiprotocol bootloader and boot manager
+limine                       # 
 linux-firmware               # Firmware files for Linux - Default set
 llvm                         # Compiler infrastructure
 moonlight-qt                 # GameStream client for PCs
