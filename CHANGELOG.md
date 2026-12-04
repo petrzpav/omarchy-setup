@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.63] - 2026-12-04
+
+### Changed
+
+- The bar appears at the top by default on screens without their own setting.
+- The bar on the laptop screen sits at the top and has a solid background instead of blur.
+
 ## [0.1.62] - 2026-12-04
 
 ### Changed
@@ -450,6 +457,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.63]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.62...v0.1.63
 [0.1.62]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.61...v0.1.62
 [0.1.61]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.60...v0.1.61
 [0.1.60]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.59...v0.1.60
