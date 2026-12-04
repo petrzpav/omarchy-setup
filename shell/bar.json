@@ -148,9 +148,9 @@
       "position": "bottom",
       "width": 100,
       "height": 0,
-      "background": "solid",
+      "background": "blur",
       "style": "default",
-      "contentSize": 13
+      "contentSize": 15
     }
   },
   "position": "bottom"
