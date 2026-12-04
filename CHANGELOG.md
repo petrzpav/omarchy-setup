@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.61] - 2026-12-04
+
+### Added
+
+- Packages limine.
+
+### Removed
+
+- Packages limine.
+
 ## [0.1.60] - 2026-12-04
 
 ### Changed
@@ -435,6 +445,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.61]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.60...v0.1.61
 [0.1.60]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.59...v0.1.60
 [0.1.59]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.58...v0.1.59
 [0.1.58]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.57...v0.1.58
