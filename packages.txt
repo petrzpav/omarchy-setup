@@ -20,13 +20,13 @@ ladybird-bin                 # Truly independent web browser (alpha)
 lazydocker                   # A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
 level-zero-loader            # API for accessing low level interfaces in oneAPI platform devices (loader)
 libpulse                     # A featureful, general-purpose sound server (client library)
-limine                       # 
 linux-firmware               # Firmware files for Linux - Default set
 llvm                         # Compiler infrastructure
 moonlight-qt                 # GameStream client for PCs
 mpv                          # a free, open source, and cross-platform media player
 noto-fonts-cjk               # Google Noto CJK fonts
 obs-studio                   # Free, open source software for live streaming and recording
+omarchy-boot-systemd         # Omarchy boot stack: systemd-boot with signed boot images and snapshot entries
 openai-codex                 # OpenAI's coding agent that runs in your terminal
 opencode                     # The open source AI coding agent
 owe-lockfeed                 # Lock screen video feed module for the OWE wallpaper engine
