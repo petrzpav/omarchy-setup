@@ -113,7 +113,7 @@
       {
         "id": "petrzpav.wallswap",
         "interval": "180",
-        "sources": "apod wallhaven"
+        "sources": "wallhaven"
       },
       {
         "id": "omarchy.bluetooth"
@@ -145,13 +145,13 @@
     },
     "eDP-1": {
       "enabled": true,
-      "position": "top",
+      "position": "bottom",
       "width": 100,
       "height": 0,
-      "background": "solid",
+      "background": "transparent",
       "style": "default",
       "contentSize": 15
     }
   },
-  "position": "top"
+  "position": "bottom"
 }

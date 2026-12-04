@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.64] - 2026-12-04
+
+### Changed
+
+- The bar sits at the bottom of the screen with a transparent background.
+- The wallpaper swapper rotates Wallhaven wallpapers only, without the NASA picture of the day.
+
 ## [0.1.63] - 2026-12-04
 
 ### Changed
@@ -457,6 +464,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.64]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.63...v0.1.64
 [0.1.63]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.62...v0.1.63
 [0.1.62]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.61...v0.1.62
 [0.1.61]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.60...v0.1.61
