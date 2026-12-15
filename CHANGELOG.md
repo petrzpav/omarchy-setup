@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.69] - 2026-12-15
+
+### Added
+
+- Packages `gamemode` and `lib32-gamemode` are installed, so games can request temporary performance optimizations.
+
 ## [0.1.68] - 2026-12-15
 
 ### Changed
@@ -489,6 +495,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.69]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.68...v0.1.69
 [0.1.68]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.67...v0.1.68
 [0.1.67]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.66...v0.1.67
 [0.1.66]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.65...v0.1.66
