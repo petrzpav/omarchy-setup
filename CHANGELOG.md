@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.67] - 2026-12-15
+
+### Added
+
+- Steam is installed, with 32-bit Intel Vulkan drivers (`lib32-vulkan-intel`) for games.
+
 ## [0.1.66] - 2026-12-04
 
 ### Removed
@@ -476,6 +482,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.67]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.66...v0.1.67
 [0.1.66]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.65...v0.1.66
 [0.1.65]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.64...v0.1.65
 [0.1.64]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.63...v0.1.64
