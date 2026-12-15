@@ -88,13 +88,15 @@
     ],
     "right": [
       {
-        "id": "omarchy.tray"
-      },
-      {
         "id": "superwhisper.pods"
       },
       {
         "id": "omarchy.keyboard-layout"
+      },
+      {
+        "id": "omarchy.tray",
+        "pinned": [],
+        "hidden": []
       },
       {
         "id": "superwhisper.panel"
