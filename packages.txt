@@ -11,6 +11,7 @@ flea                         # Fast, keyboard-first file manager for Omarchy
 aur:fresh-editor-bin         # A lightweight, fast terminal-based text editor with LSP support and TypeScript plugins
 fuzzel                       # Application launcher for wlroots based Wayland compositors
 fwupd                        # Simple daemon to allow session software to update firmware
+gamemode                     # A daemon/lib combo that allows games to request a set of optimisations be temporarily applied to the host OS
 ghostty                      # Fast, native, feature-rich terminal emulator pushing modern features
 github-cli                   # The GitHub CLI
 google-cloud-cli             # Command line tools for Google Cloud: gcloud and bq
@@ -19,6 +20,7 @@ kdenlive                     # A non-linear video editor for Linux using the MLT
 ladybird-bin                 # Truly independent web browser (alpha)
 lazydocker                   # A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
 level-zero-loader            # API for accessing low level interfaces in oneAPI platform devices (loader)
+lib32-gamemode               # A daemon/lib combo that allows games to request a set of optimisations be temporarily applied to the host OS
 lib32-vulkan-intel           # Open-source Vulkan driver for Intel GPUs - 32-bit
 libpulse                     # A featureful, general-purpose sound server (client library)
 linux-firmware               # Firmware files for Linux - Default set
