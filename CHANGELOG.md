@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.68] - 2026-12-15
+
+### Changed
+
+- The system tray sits after the keyboard layout indicator on the right side of the bar, and it shows no pinned or hidden icons by default.
+
 ## [0.1.67] - 2026-12-15
 
 ### Added
@@ -482,6 +488,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.68]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.67...v0.1.68
 [0.1.67]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.66...v0.1.67
 [0.1.66]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.65...v0.1.66
 [0.1.65]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.64...v0.1.65
