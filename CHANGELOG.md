@@ -20,6 +20,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - The dictation indicator no longer shows in the bar.
 
+### Fixed
+
+- The bar indicators show again; the widget was shipped empty.
+
 ## [0.1.69] - 2026-12-15
 
 ### Added
