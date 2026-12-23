@@ -23,8 +23,8 @@ declare -A ABOUT=(
   [packages]="Extra apps and tools from packages.txt (missing ones only)"
   [theme]="Monokai Pro theme (and set it active)"
   [hypr]="Gaps, rounded corners, keybindings, crash-safe screen recording"
-  [plugins]="Bar plugins: omapager, wallswap, indicators"
-  [bar]="Bar layout: bottom, transparent, pager + indicators in the center"
+  [plugins]="Bar plugins: wallswap, indicators"
+  [bar]="Bar layout: bottom, transparent, indicators in the center"
   [herdr]="herdr: tmux-like keys, space switcher, persistent spaces"
 )
 
@@ -160,18 +160,22 @@ if io.open(omarchy_setup, \"r\") then dofile(omarchy_setup) end" "$conf"
 mod_plugins() {
   sync plugins/petrzpav.indicators "$CFG/omarchy/plugins/petrzpav.indicators"
 
-  local url id
-  for url in https://github.com/njpatel/omapager.git https://github.com/petrzpav/omarchy-wallswap.git; do
-    id="$(basename "$url" .git)"
-    case $id in omapager) id=njpatel.omapager ;; omarchy-wallswap) id=petrzpav.wallswap ;; esac
-    if [[ -d $CFG/omarchy/plugins/$id ]]; then
-      skip "plugin $id is installed (update: omarchy plugin update $id)"
-    else
-      step "plugin $id"
-      backup "$CFG/omarchy/plugins/$id"
-      run omarchy plugin add "$url" --yes
-    fi
-  done
+  local id=petrzpav.wallswap
+  if [[ -d $CFG/omarchy/plugins/$id ]]; then
+    skip "plugin $id is installed (update: omarchy plugin update $id)"
+  else
+    step "plugin $id"
+    backup "$CFG/omarchy/plugins/$id"
+    run omarchy plugin add https://github.com/petrzpav/omarchy-wallswap.git --yes
+  fi
+
+  # Installed by this setup up to 0.1.70; it clashes with Omarchy's own notifications.
+  if omarchy plugin list 2>/dev/null | grep -E '^njpatel\.omapager +enabled' >/dev/null; then
+    step "notifications: back to Omarchy's own, omapager disabled"
+    backup "$CFG/omarchy/shell.json"
+    run omarchy plugin disable njpatel.omapager
+    run omarchy plugin enable omarchy.notifications
+  fi
   ((DRY)) || omarchy-shell shell rescanPlugins >/dev/null 2>&1 || true
 }
 

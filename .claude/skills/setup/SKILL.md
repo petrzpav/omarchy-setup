@@ -7,7 +7,7 @@ description: Finish the omarchy-setup on this machine with the person - restore 
 
 `./install` (in this repo) has already applied the shared, machine-independent part:
 the Monokai Pro theme, gaps and rounding, keybindings, crash-safe screen recording,
-the bar layout, the omapager, wallswap and indicators plugins, the herdr setup,
+the bar layout, the wallswap and indicators plugins, the herdr setup,
 and the extra packages in `packages.txt`. Your job is the
 part that depends on this person and this machine.
 

@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.71] - 2026-12-23
+
 ## [0.1.70] - 2026-12-23
 
 ### Added
@@ -19,6 +21,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Removed
 
 - The dictation indicator no longer shows in the bar.
+
+### Fixed
+
+- The bar indicators show again; the widget was shipped empty.
 
 ## [0.1.69] - 2026-12-15
 
@@ -511,6 +517,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.71]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.70...v0.1.71
 [0.1.70]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.69...v0.1.70
 [0.1.69]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.68...v0.1.69
 [0.1.68]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.67...v0.1.68

@@ -1,8 +1,8 @@
 # omarchy-setup
 
 My [Omarchy](https://omarchy.org) setup, ready to apply on top of a fresh install:
-Monokai Pro theme, tighter gaps and rounded corners, a bottom transparent bar with a
-workspace pager and status indicators, rotating wallpapers and crash-safe screen
+Monokai Pro theme, tighter gaps and rounded corners, a bottom transparent bar with
+status indicators, rotating wallpapers and crash-safe screen
 recording. After that, an AI agent sets up the parts that depend on you: it brings
 back your files and settings from an old backup, then monitors, keyboard, automatic
 backups, accounts and optional apps.
@@ -35,7 +35,7 @@ git clone https://github.com/petrzpav/omarchy-setup.git ~/.local/share/omarchy-s
 | `packages` | Installs the apps and tools in [`packages.txt`](packages.txt) that are missing (asks for your sudo password); one that fails is reported at the end and the rest still installs |
 | `theme` | Copies the Monokai Pro theme to `~/.config/omarchy/themes/` and makes it the active theme |
 | `hypr` | Adds a line to `~/.config/hypr/hyprland.lua` that loads [`hypr/team.lua`](hypr/team.lua) (gaps, rounding, keybindings); copies the screen recording scripts to `~/.local/bin` |
-| `plugins` | Installs the bar plugins [omapager](https://github.com/njpatel/omapager), [wallswap](https://github.com/petrzpav/omarchy-wallswap) and the bundled `petrzpav.indicators` |
+| `plugins` | Installs the bar plugin [wallswap](https://github.com/petrzpav/omarchy-wallswap) and the bundled `petrzpav.indicators` |
 | `bar` | Replaces the `bar` section of `~/.config/omarchy/shell.json` with [`shell/bar.json`](shell/bar.json); your other shell settings stay |
 | `herdr` | Replaces `~/.config/herdr/config.toml` with [`herdr/config.toml`](herdr/config.toml) (tmux-like keys on Ctrl + Space); copies the space switcher, sort and theme scripts to `~/.local/bin`; links the [persistent spaces](herdr/plugins/persistent-spaces) plugin |
 
