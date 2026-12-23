@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [0.1.71] - 2026-12-23
 
+### Changed
+
+- Notifications come from Omarchy itself again; running `./install` switches over a setup that still uses omapager.
+
+### Removed
+
+- The omapager plugin is no longer installed, as it kept notifications from being dismissed.
+
 ## [0.1.70] - 2026-12-23
 
 ### Added
