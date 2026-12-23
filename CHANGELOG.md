@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.70] - 2026-12-23
+
+### Added
+
+- The bar indicator settings offer warnings for passwordless sudo, passwordless login and remote sessions.
+- The screen recording indicator glows with your microphone level while recording.
+
+### Changed
+
+- The Stay Awake indicator shows a mug without a saucer.
+- Bar indicator tooltips follow the system language.
+
+### Removed
+
+- The dictation indicator no longer shows in the bar.
+
 ## [0.1.69] - 2026-12-15
 
 ### Added
@@ -495,6 +511,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.70]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.69...v0.1.70
 [0.1.69]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.68...v0.1.69
 [0.1.68]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.67...v0.1.68
 [0.1.67]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.66...v0.1.67
