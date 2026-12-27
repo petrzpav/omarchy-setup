@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.72] - 2026-12-27
+
+### Changed
+
+- The description of the `flea` file manager in the package list calls it a file manager for Linux.
+
 ## [0.1.71] - 2026-12-23
 
 ### Changed
@@ -524,6 +530,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.72]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.71...v0.1.72
 [0.1.71]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.70...v0.1.71
 [0.1.70]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.69...v0.1.70
 [0.1.69]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.68...v0.1.69
