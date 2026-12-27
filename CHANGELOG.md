@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.73] - 2026-12-27
+
+### Added
+
+- `hyprlock` screen locker is included in the installed packages.
+
 ## [0.1.72] - 2026-12-27
 
 ### Changed
@@ -530,6 +536,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.73]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.72...v0.1.73
 [0.1.72]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.71...v0.1.72
 [0.1.71]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.70...v0.1.71
 [0.1.70]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.69...v0.1.70
