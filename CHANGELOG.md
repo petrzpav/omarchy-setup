@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.74] - 2026-12-27
+
+### Removed
+
+- The bar no longer shows the Omarchy menu button on the left.
+
 ## [0.1.73] - 2026-12-27
 
 ### Added
@@ -529,6 +535,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.74]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.73...v0.1.74
 [0.1.73]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.72...v0.1.73
 [0.1.72]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.71...v0.1.72
 [0.1.71]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.70...v0.1.71
