@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.73] - 2026-12-27
+
+### Added
+
+- `hyprlock` screen locker is included in the installed packages.
+
 ## [0.1.72] - 2026-12-27
 
 ### Changed
@@ -523,6 +529,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.73]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.72...v0.1.73
 [0.1.72]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.71...v0.1.72
 [0.1.71]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.70...v0.1.71
 [0.1.70]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.69...v0.1.70
