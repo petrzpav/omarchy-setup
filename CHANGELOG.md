@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.78] - 2027-01-01
+
+### Added
+
+- The bar shows an agents widget.
+
+### Changed
+
+- Tray icons show directly on the bar by default, instead of behind the tray arrow.
+
 ## [0.1.77] - 2027-01-01
 
 ### Changed
@@ -553,6 +563,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.78]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.77...v0.1.78
 [0.1.77]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.76...v0.1.77
 [0.1.76]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.75...v0.1.76
 [0.1.75]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.74...v0.1.75
