@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.79] - 2027-01-01
+
+### Added
+
+- Grok Build (`grok-cli`), xAI's terminal coding agent, is installed with the setup.
+
 ## [0.1.78] - 2027-01-01
 
 ### Added
@@ -570,6 +576,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.79]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.78...v0.1.79
 [0.1.78]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.77...v0.1.78
 [0.1.77]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.76...v0.1.77
 [0.1.76]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.75...v0.1.76
