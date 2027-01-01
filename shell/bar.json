@@ -86,7 +86,7 @@
         "id": "omarchy.keyboard-layout"
       },
       {
-        "id": "omarchy.tray",
+        "id": "petrzpav.tray",
         "pinned": [
           "Grok Bot_status_icon_1"
         ],
@@ -102,6 +102,9 @@
         "onClick": "omarchy-launch-floating-terminal-with-presentation ~/.config/omarchy/plugins/petrzpav.alerts/bin/alerts-panel",
         "tooltip": "Alerts",
         "type": "command"
+      },
+      {
+        "id": "omarchy.agents"
       },
       {
         "id": "petrzpav.wallswap",

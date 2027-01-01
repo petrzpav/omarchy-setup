@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.78] - 2027-01-01
+
+### Added
+
+- The bar shows an agents widget.
+
+### Changed
+
+- Tray icons show directly on the bar by default, instead of behind the tray arrow.
+
 ## [0.1.77] - 2027-01-01
 
 ### Changed
@@ -560,6 +570,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
 [Unreleased]: https://github.com/petrzpav/omarchy-setup/compare/staging...dev
+[0.1.78]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.77...v0.1.78
 [0.1.77]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.76...v0.1.77
 [0.1.76]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.75...v0.1.76
 [0.1.75]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.74...v0.1.75
