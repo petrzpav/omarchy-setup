@@ -16,6 +16,7 @@ ghostty                      # Fast, native, feature-rich terminal emulator push
 github-cli                   # The GitHub CLI
 google-cloud-cli             # Command line tools for Google Cloud: gcloud and bq
 grok-bot                     # Grok Bot desktop agent
+grok-cli                     # Grok Build, xAI's terminal coding agent
 hyprlock                     # hyprland’s GPU-accelerated screen locking utility
 intel-compute-runtime        # Intel(R) Graphics Compute Runtime for oneAPI Level Zero and OpenCL(TM) Driver
 kdenlive                     # A non-linear video editor for Linux using the MLT video framework
