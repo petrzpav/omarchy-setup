@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.1.76] - 2027-01-01
+
+### Added
+
+- Packages grok-bot.
+
 ## [0.1.75] - 2026-12-31
 
 ### Changed
@@ -541,6 +547,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Restore from an old computer's backup, and automatic local / USB restic backups.
 - Optional remote access from the iPhone (Tailscale + Heeler).
 
+[0.1.76]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.75...v0.1.76
 [0.1.75]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.74...v0.1.75
 [0.1.74]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.73...v0.1.74
 [0.1.73]: https://github.com/petrzpav/omarchy-setup/compare/v0.1.72...v0.1.73
