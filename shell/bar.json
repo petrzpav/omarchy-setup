@@ -87,7 +87,9 @@
       },
       {
         "id": "omarchy.tray",
-        "pinned": [],
+        "pinned": [
+          "Grok Bot_status_icon_1"
+        ],
         "hidden": []
       },
       {
